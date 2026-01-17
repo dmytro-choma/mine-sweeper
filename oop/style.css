@@ -1,0 +1,24 @@
+:root {
+    --bg-color: #f0f0f0;
+    --cell-size: 30px;
+    --cell-closed: #bdbdbd;
+    --cell-open: #e0e0e0;
+    --border-color: #888;
+}
+
+body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: var(--bg-color); margin: 0; }
+.game-container { text-align: center; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.status-bar { margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center; width: 100%; }
+table { border-collapse: collapse; margin: 0 auto; border: 2px solid #555; }
+td { width: var(--cell-size); height: var(--cell-size); border: 1px solid var(--border-color); background-color: var(--cell-closed); text-align: center; vertical-align: middle; font-weight: bold; cursor: pointer; user-select: none; font-size: 14px; }
+td.open { background-color: var(--cell-open); cursor: default; }
+td.flagged { color: red; }
+td.mine { background-color: #ff4d4d; }
+td[data-val="1"] { color: blue; }
+td[data-val="2"] { color: green; }
+td[data-val="3"] { color: red; }
+td[data-val="4"] { color: darkblue; }
+td[data-val="5"] { color: brown; }
+td[data-val="6"] { color: teal; }
+td[data-val="7"] { color: black; }
+td[data-val="8"] { color: gray; }
